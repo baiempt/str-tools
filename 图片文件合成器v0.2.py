@@ -32,7 +32,7 @@ except Exception:
     HAS_PIL = False
 
 # 默认产物保存目录:脚本所在目录(可在界面中修改)
-OUTPUT_DIR = os.path.dirname(os.path.abspath(__file__)) or r"F:\1\爬取b站内容skill"
+OUTPUT_DIR = os.path.dirname(os.path.abspath(__file__)) or r"F:\1"
 
 # 内嵌文本的起止 / 元信息 / 二进制标记
 MD_EMBED_START = b"<!-- __MD_EMBEDDED_START__ -->"
